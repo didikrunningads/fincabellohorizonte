@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-canvas: #F6F5F1;
+  --color-surface: #FCFBF9;
+  --color-ink: #171A18;
+  --color-muted: #525954;
+  --color-border: #E2E0D8;
+  --color-pine: #1C3227;
+  --color-pine-hover: #14251C;
+  --color-bronze: #8F754B;
+  --color-bronze-light: #C8AF82;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes slowKenBurns {
+  0% {
+    transform: scale(1.0);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1.0);
+  }
+}
+
+.hero-ken-burns {
+  animation: slowKenBurns 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes drawRidge {
+  from {
+    stroke-dashoffset: 220;
+    opacity: 0.25;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes drawLine {
+  from {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes logoReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fve-draw-ridge {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 0;
+  animation: drawRidge 1.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.fve-draw-horizon {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 0;
+  animation: drawLine 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+}
+
+.fve-draw-terrace {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 0;
+  animation: drawLine 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.65s both;
+}
+
+.fve-logo-wordmark {
+  animation: logoReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-ken-burns,
+  .fve-draw-ridge,
+  .fve-draw-horizon,
+  .fve-draw-terrace,
+  .fve-logo-wordmark {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
