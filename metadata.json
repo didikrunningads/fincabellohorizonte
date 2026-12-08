@@ -1,0 +1,8 @@
+{
+  "name": "Finca Valle Escondido",
+  "description": "Contemporary mountain estate in Pantanillo, San Pedro de los Milagros, Antioquia, Colombia. Available for private stays and private sale inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
