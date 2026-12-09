@@ -574,7 +574,7 @@
         locationLine: 'Pantanillo · San Pedro de los Milagros · Antioquia, Colombia',
         headline: 'Donde el diseño contemporáneo se encuentra con la calma de los Andes',
         subheadline:
-          'Una finca privada de muros de vidrio rodeada de paisajes pastorales y el canto de las aves, a solo 1 hora y 15 minutos de Medellín. Disponible para alquiler y venta privada.',
+          'Una finca privada de muros de vidrio rodeada de hermosos paisajes campestres y el canto de las aves, a solo 1 hora y 15 minutos de Medellín. Disponible para alquiler y venta privada.',
         primaryCta: 'Quiero Alquilar',
         secondaryCta: 'Quiero Comprar',
         scrollHint: 'Explorar la propiedad',
@@ -594,7 +594,7 @@
       },
       features: {
         kicker: 'Sellos Arquitectónicos',
-        heading: 'Diseñada para la quietud, la luz natural y el horizonte abierto',
+        heading: 'Diseñada para desconectar y descansar, disfrutando de luz natural y paisajes cautivadores',
         intro: 'Cada visual, material y transición fue concebido para integrar el clima fresco de las montañas antioqueñas en la vida cotidiana.',
         items: [
           {
