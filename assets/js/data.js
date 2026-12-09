@@ -6,8 +6,8 @@
    * ========================================================================== */
   var SITE_CONFIG = {
     propertyName: 'Finca Bello Horizonte',
-    heroVimeoUrl: 'https://vimeo.com/user266700442/fincabellohorizonte-main',
-    heroVimeoId: '1253434967',
+    heroVimeoUrl: 'https://vimeo.com/1253984579?share=copy',
+    heroVimeoId: '1253984579',
     heroPosterSrc: './assets/images/fbh-front-01.jpg',
     airbnbUrl: 'https://www.airbnb.com/rooms/1664588626550933076',
     instagramUrl: 'https://www.instagram.com/bellohorizonte.sanpedro',
@@ -189,99 +189,111 @@
    * ========================================================================== */
   var GALLERY_VIDEOS = [
     {
-      id: 'vimeo-main',
-      vimeoId: '1253434967',
-      vimeoUrl: 'https://vimeo.com/user266700442/fincabellohorizonte-main?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234880710-b1278266545c287f9f792e7ef239c3d60f880831345395a021838768fda918d3-d_1280?region=us',
-      durationSeconds: 31,
-      title: {
-        en: 'Finca Bello Horizonte — Main Film',
-        es: 'Finca Bello Horizonte — Video Principal',
-      },
-      caption: {
-        en: 'Full architectural overview of Finca Bello Horizonte set above the emerald valleys of Pantanillo.',
-        es: 'Recorrido arquitectónico principal por Finca Bello Horizonte sobre los valles verdes de Pantanillo.',
-      },
+    id: 'vimeo-main',
+    vimeoId: '1253984579',
+    vimeoUrl: 'https://vimeo.com/1253984579?share=copy',
+    thumbnailUrl:
+      'https://i.vimeocdn.com/video/2234880710-b1278266545c287f9f792e7ef239c3d60f880831345395a021838768fda918d3-d_1280?region=us',
+    durationSeconds: 31,
+    title: {
+      en: 'Luxury Glass Mountain Home Near Medellín, Colombia',
+      es: 'Casa Moderna de Cristal Cerca de Medellín',
     },
-    {
-      id: 'vimeo-02',
-      vimeoId: '1253437767',
-      vimeoUrl: 'https://vimeo.com/1253437767?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234884724-dab25aeb485f7f1423d61b7bd540bf16b175977b51ab6395dd33ad360366555a-d_1280?region=us',
-      durationSeconds: 44,
-      title: { en: 'Finca Bello Horizonte — 02', es: 'Finca Bello Horizonte — 02' },
-      caption: {
-        en: 'Video tour clip 02 showcasing the estate atmosphere and surrounding Andean landscape.',
-        es: 'Recorrido en video 02 mostrando la atmósfera de la finca y el paisaje andino.',
-      },
+    caption: {
+      en: 'Tour this private glass mountain home with stone fireplace and countryside views near Medellín. Book on Airbnb or buy.',
+      es: 'Recorre esta casa privada de cristal con chimenea y vistas campestres cerca de Medellín. Disponible en Airbnb o venta.',
     },
-    {
-      id: 'vimeo-03',
-      vimeoId: '1253437936',
-      vimeoUrl: 'https://vimeo.com/1253437936?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234884925-6be72e504139c5eceb106cc1f77df0148794af00a69a9aeef4edc3323479845f-d_1280?region=us',
-      durationSeconds: 25,
-      title: { en: 'Finca Bello Horizonte — 03', es: 'Finca Bello Horizonte — 03' },
-      caption: {
-        en: 'Video tour clip 03 highlighting the glass living spaces and natural highland light.',
-        es: 'Recorrido en video 03 destacando los espacios de vidrio y la luz natural de montaña.',
-      },
+  },
+  {
+    id: 'vimeo-02',
+    vimeoId: '1253996371',
+    vimeoUrl: 'https://vimeo.com/1253996371?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1253996371.jpg',
+    durationSeconds: 44,
+    title: {
+      en: 'Open-Concept Glass Mountain Home Near Medellín, Colombia',
+      es: 'Casa de Cristal con Terraza Cerca de Medellín',
     },
-    {
-      id: 'vimeo-04',
-      vimeoId: '1253438696',
-      vimeoUrl: 'https://vimeo.com/1253438696?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234886238-e617a3e9c42b74e71c43fc5a92173e871ee4f3e9f6653388a12e9c4dd0fc97f3-d_1280?region=us',
-      durationSeconds: 31,
-      title: { en: 'Finca Bello Horizonte — 04', es: 'Finca Bello Horizonte — 04' },
-      caption: {
-        en: 'Video tour clip 04 capturing indoor-outdoor transitions and open viewing terraces.',
-        es: 'Recorrido en video 04 capturando la integración interior-exterior y las terrazas abiertas.',
-      },
+    caption: {
+      en: 'Glass mountain home near Medellín with a panoramic BBQ terrace, modern kitchen, and countryside views. Book on Airbnb or buy.',
+      es: 'Casa de cristal cerca de Medellín con terraza BBQ, cocina moderna y vistas campestres. Disponible en Airbnb o venta.',
     },
-    {
-      id: 'vimeo-05',
-      vimeoId: '1253438972',
-      vimeoUrl: 'https://vimeo.com/1253438972?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234886622-6ae5bf65c6914ff985a86e82e51d8ce189fb0772882b26b5b9156c6d34d77c0f-d_1280?region=us',
-      durationSeconds: 24,
-      title: { en: 'Finca Bello Horizonte — 05', es: 'Finca Bello Horizonte — 05' },
-      caption: {
-        en: 'Video tour clip 05 exploring quiet mountain corners and pastoral surroundings.',
-        es: 'Recorrido en video 05 explorando los rincones tranquilos y el entorno campestre.',
-      },
+  },
+  {
+    id: 'vimeo-03',
+    vimeoId: '1254001594',
+    vimeoUrl: 'https://vimeo.com/1254001594?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1254001594.jpg',
+    durationSeconds: 25,
+    title: {
+      en: 'Glass Mountain Home Kitchen & Open Living',
+      es: 'Cocina Moderna y Sala de Cristal Medellín',
     },
-    {
-      id: 'vimeo-06',
-      vimeoId: '1253439080',
-      vimeoUrl: 'https://vimeo.com/1253439080?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234886846-3d92ba708d0c23e27fb69047215352550ab8f1ef8f7e50366f9d57dedee7773e-d_1280?region=us',
-      durationSeconds: 32,
-      title: { en: 'Finca Bello Horizonte — 06', es: 'Finca Bello Horizonte — 06' },
-      caption: {
-        en: 'Video tour clip 06 gliding over the private grounds in San Pedro de los Milagros.',
-        es: 'Recorrido en video 06 sobre el terreno privado en San Pedro de los Milagros.',
-      },
+    caption: {
+      en: 'Tour this private glass mountain home near Medellín featuring a modern kitchen island, wood ceilings, and serene countryside views.',
+      es: 'Recorre esta casa de montaña en cristal cerca de Medellín con isla de cocina, techos de madera y vistas campestres.',
     },
-    {
-      id: 'vimeo-07',
-      vimeoId: '1253439180',
-      vimeoUrl: 'https://vimeo.com/1253439180?share=copy',
-      thumbnailUrl:
-        'https://i.vimeocdn.com/video/2234887046-cbf0d774c9b1e5805351d536563a22abc69f59c5a9aa02bfa585406f2e12337c-d_1280?region=us',
-      durationSeconds: 27,
-      title: { en: 'Finca Bello Horizonte — 07', es: 'Finca Bello Horizonte — 07' },
-      caption: {
-        en: 'Video tour clip 07 showing twilight views across the Antioquia highlands.',
-        es: 'Recorrido en video 07 mostrando vistas al atardecer sobre las montañas de Antioquia.',
-      },
+  },
+  {
+    id: 'vimeo-04',
+    vimeoId: '1254017939',
+    vimeoUrl: 'https://vimeo.com/1254017939?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1254017939.jpg',
+    durationSeconds: 31,
+    title: {
+      en: 'Panoramic Glass Living Room & Stone Fireplace',
+      es: 'Sala de Cristal y Chimenea Cerca de Medellín',
     },
+    caption: {
+      en: 'Relax in this private glass mountain retreat near Medellín with a stone fireplace, dining area, and sweeping green countryside views.',
+      es: 'Relájate en este retiro de montaña cerca de Medellín con chimenea de piedra, comedor elegante y vistas panorámicas campestres.',
+    },
+  },
+  {
+    id: 'vimeo-05',
+    vimeoId: '1254017941',
+    vimeoUrl: 'https://vimeo.com/1254017941?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1254017941.jpg',
+    durationSeconds: 24,
+    title: {
+      en: 'Mountain Home Dining Room & Wine Bar',
+      es: 'Comedor de Madera y Bar Privado Medellín',
+    },
+    caption: {
+      en: 'Explore this glass mountain home near Medellín featuring a live-edge dining table, custom wine bar, kitchen island, and fireplace.',
+      es: 'Explora esta casa de montaña cerca de Medellín con comedor de madera, bar de vinos, isla moderna y chimenea.',
+    },
+  },
+  {
+    id: 'vimeo-06',
+    vimeoId: '1254017937',
+    vimeoUrl: 'https://vimeo.com/1254017937?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1254017937.jpg',
+    durationSeconds: 32,
+    title: {
+      en: 'Indoor-Outdoor Glass Home & Panoramic Terrace',
+      es: 'Terraza Panorámica y Sala de Cristal Medellín',
+    },
+    caption: {
+      en: 'Step from the fireplace lounge onto a covered panoramic terrace with BBQ and lush countryside views near Medellín, Colombia.',
+      es: 'Pasa de la sala con chimenea a una terraza cubierta con BBQ y vistas verdes campestres cerca de Medellín.',
+    },
+  },
+  {
+    id: 'vimeo-07',
+    vimeoId: '1254017938',
+    vimeoUrl: 'https://vimeo.com/1254017938?share=copy',
+    thumbnailUrl: 'https://vumbnail.com/1254017938.jpg',
+    durationSeconds: 27,
+    title: {
+      en: 'Cozy Window Seat & Modern Mountain Interior',
+      es: 'Rincón de Lectura e Interior Moderno Medellín',
+    },
+    caption: {
+      en: 'Discover this private glass mountain home near Medellín with a garden window seat, open living room, and modern staircase.',
+      es: 'Descubre esta casa de cristal cerca de Medellín con asiento junto al jardín, sala abierta y escalera de diseño moderno.',
+    },
+  },
   ];
 
   /* ==========================================================================
@@ -475,7 +487,7 @@
         videosTab: 'Videos',
         backToGrid: 'All photos & videos',
         videosSectionHeading: 'Estate Videos',
-        videosSectionSubheading: 'Cinematic walkthroughs hosted on Vimeo — play inline or expand to full screen.',
+        videosSectionSubheading: 'Cinematic walkthrough videos — play inline or expand to full screen.',
         photosSectionHeading: 'Photo Tour',
         photosSectionSubheading: '30 curated architectural frames and ready-to-fill estate photography slots.',
         playVideo: 'Play video',
@@ -660,7 +672,7 @@
         videosTab: 'Videos',
         backToGrid: 'Todas las fotos y videos',
         videosSectionHeading: 'Videos de la Finca',
-        videosSectionSubheading: 'Recorridos en video desde Vimeo — reprodúcelos aquí o ábrelos en pantalla completa.',
+        videosSectionSubheading: 'Recorridos en video — reprodúcelos aquí o ábrelos en pantalla completa.',
         photosSectionHeading: 'Recorrido Fotográfico',
         photosSectionSubheading: '30 espacios de fotografía arquitectónica de la propiedad.',
         playVideo: 'Reproducir video',
